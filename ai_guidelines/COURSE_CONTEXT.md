@@ -23,7 +23,7 @@ All of the following are Project files.
 
 Order of authority for content and conventions: the activity at hand, then this file, then the lectures, then the textbook. The textbook never overrides course conventions; map its notation onto them.
 
-Printed page numbers and PDF page numbers of the textbook differ. Cite the printed page where it is visible and label PDF page numbers as such.
+Printed page numbers and PDF page numbers of the textbook differ. Cite the printed page where it is visible and label PDF page numbers as such. In the course PDF, Preface pages vii–xii are PDF pages 7–12; after that the PDF page is higher than the printed page by an offset that shrinks through the book, from 16 in Chapter 1 to 6 in Chapter 12 and 4 in the back matter.
 
 ## Canonical modelling pipeline
 
@@ -47,7 +47,7 @@ Students should learn to:
 - nondimensionalize ODE/PDE models and interpret dimensionless groups such as the Péclet and Biot numbers;
 - identify dominant balances and justify neglected terms quantitatively;
 - distinguish regular and singular perturbations and construct boundary-layer approximations;
-- model advection, diffusion, and advection–diffusion of mass, and heat transfer, and compare Fick's law, Fourier's law, and Newton's law of cooling;
+- model heat transfer, including lumped (Newton cooling) models, and advection, diffusion, and advection–diffusion of mass, and compare Fourier's law, Newton's law of cooling, and Fick's law;
 - solve linear problems with Fourier series and separation of variables, self-similar and fundamental solutions, and superposition;
 - recognize multiple spatial scales, derive homogenized (effective) models, and state their limitations;
 - take a model from industrial practice through the whole pipeline, including calibration against data and uncertainty;
@@ -56,25 +56,36 @@ Students should learn to:
 
 ## Semester scope
 
-| Week | Canonical topic | Related textbook chapters (indicative) |
+| Week | Canonical topic | Textbook sections (printed pages) |
 |---:|---|---|
-| 1 | Introduction to mathematical modelling; dimensional analysis | 1, 4 |
-| 2 | Continuum modelling; vector analysis | 2 |
-| 3 | Conservation law; constitutive laws | 2 |
-| 4 | Regular perturbations; nondimensionalization of models | 4, 6 |
-| 5 | Singular perturbations; boundary layer | 6, 7 |
-| 6 | Advection and mass transport | 2 |
-| 7 | Mass diffusion; advection–diffusion models | 2; 7 for advection-dominated layers |
+| 1 | Introduction to mathematical modelling; dimensional analysis | Preface (pp. vii–xii); 4.1–4.2, 4.4–4.5 (pp. 85–88, 98–104); 1.1–1.3 (pp. 4–10) as first examples of model formulation |
+| 2 | Continuum modelling; vector analysis | 2.1 (pp. 24–26) |
+| 3 | Conservation law; constitutive laws | 2.2 (pp. 26–28) |
+| 4 | Regular perturbations; nondimensionalization of models | 4.3 (pp. 88–97); 6.1–6.4 (pp. 127–139) |
+| 5 | Singular perturbations; boundary layer | 6.5 (pp. 139–142); 7.1–7.4 (pp. 148–162) |
+| 6 | Heat transfer | No dedicated treatment; analogues in 5.5 (pp. 118–121), 8.1 (pp. 167–170), 8.3–8.4 (pp. 174–179) |
+| 7 | Newton's law of cooling; lumped models | Not covered; analogues in 1.2, Eq. (1.9) (p. 6), 1.4 (p. 10), 4.3.2 (pp. 91–95) |
 | 8 | Midterm examination: Weeks 1–7 | — |
-| 9 | Heat transfer | 2; 1 for lumped (Newton cooling) models |
-| 10 | Fourier series; method of separation of variables | No dedicated chapter; search the book |
-| 11 | Self-similar and fundamental solutions | 5 |
-| 12 | Multiple spatial scales; homogenization | 8, 11; search for homogenization |
-| 13 | A model from industrial practice | 12 |
-| 14 | A model from industrial practice | 12 |
+| 9 | Advection and mass transport | 2.3–2.5 (pp. 28–34); 2.6 (pp. 34–39) for nonlinear advection and shocks |
+| 10 | Mass diffusion; advection–diffusion models | 4.3.3 (pp. 95–97); 5.5 (pp. 118–121); 11.3 (pp. 223–228); 7.1 (pp. 148–150) for advection-dominated layers |
+| 11 | Self-similar and fundamental solutions | 5.1–5.6 (pp. 114–122); 11.1 (pp. 215–219) |
+| 12 | Multiple spatial scales; homogenization | No homogenization; related reductions in 8.2–8.4 (pp. 170–179) and 11.3 (pp. 223–228); 9.4 (p. 191) for the method of multiple scales |
+| 13 | A model from industrial practice | 12.1–12.3 (pp. 235–250) |
+| 14 | A model from industrial practice | 12.1–12.3 (pp. 235–250) |
 | 15 | Final examination | — |
 
-The chapter column is inferred from chapter titles, not from a section-by-section comparison with the lectures. Confirm each link by searching the textbook and do not force a match. Chapters 3, 9, and 10 have no corresponding week; 9 and 10 may still supply perturbation examples.
+The section column was checked against the text of the course PDF. Confirm a location before citing it, and do not force a match where the column says a topic is not covered. Coverage notes:
+
+- **Heat- and mass-transfer laws (Weeks 3, 6, 7, 10):** the book never mentions cooling, Newton's law of cooling, lumped-capacitance models, or the Biot number, and it does not state Fourier's or Fick's law. Section 2.2 derives conservation laws with a flux $q$ but names constitutive relations only for stress (p. 28). Take these laws and models from the lectures.
+- **Heat transfer (Week 6):** 5.5 solves the heat equation but does not derive it; 5.5.2 gives the semi-infinite (erf) solution. Sections 8.1 and 8.3–8.4 solve Laplace's equation for electrostatics, noting that the same equation governs heat conduction (p. 167); the insulated wire can be read as steady conduction in a slender body with insulated sides. Fourier series are used in 8.1 and summarised in Appendix A (p. 253).
+- **Lumped models (Week 7):** first-order relaxation, as in the decay equation (1.9) and the terminal-velocity model $dv/dt=1-\mathrm{St}\,v$ (4.3.2), has the same mathematical form as Newton cooling.
+- **Vector analysis (Week 2):** 2.1 uses the divergence theorem (p. 26) without reviewing vector calculus.
+- **Advection–diffusion (Week 10):** the Péclet number and diffusive timescale $L^2/D$ appear in 4.3.3; the book's physical advection–diffusion model is Taylor dispersion (11.3). Problem (7.1) has the form of steady advection–diffusion with decay, with $\varepsilon$ in the role of $1/\mathrm{Pe}$, but the book treats it as an abstract ODE.
+- **Fundamental solutions (Week 11):** 5.5.1 gives the Gaussian point-source solution; the book has no Green's-function or convolution formula for general data.
+- **Homogenization (Week 12):** it is named only in an Epilogue footnote (p. 251). Chapter 8 reduces slender domains using the aspect ratio, and 11.3 averages across a channel to obtain an effective (enhanced) diffusion coefficient; these are the nearest analogues of an effective model. Section 9.4 introduces two-scale expansions, but in time.
+- **Industrial practice (Weeks 13–14):** the case studies are lubrication theory, the hard-disk air-bearing slider (12.2), and rivulets; none includes calibration against data or uncertainty.
+- **Useful exercises:** 5.4 (heat equation on a half-line), 11.2 (convection–diffusion–reaction), 11.8 (Taylor dispersion in a pipe).
+- Chapters 3 and 10 have no corresponding week, and Chapter 9 links only through 9.4; Chapters 9 and 10 may still supply perturbation examples.
 
 Topics build on each other in this order. Practice for the midterm stays within Weeks 1–7.
 
