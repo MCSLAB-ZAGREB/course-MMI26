@@ -6,7 +6,7 @@ from matplotlib.animation import FuncAnimation
 
 # Parameters
 N = 21
-r = 0.5
+r = 0.8
 n_steps = 50
 
 # Initial condition
